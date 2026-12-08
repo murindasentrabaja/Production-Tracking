@@ -15,7 +15,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 input:focus-visible,select:focus-visible,textarea:focus-visible{outline:0}
 .rp{position:relative;overflow:hidden;cursor:pointer}
 .rip{position:absolute;border-radius:50%;background:rgba(13,71,161,.24);transform:scale(0);animation:rp .65s ease-out;pointer-events:none}
-.g .rip,.x .rip,.p .rip,.y .rip,.lb .rip{background:rgba(255,255,255,.5)}
+.g .rip,.x .rip,.p .rip,.y .rip,.lgb .rip{background:rgba(255,255,255,.5)}
 @keyframes rp{to{transform:scale(1);opacity:0}}@keyframes fi{from{opacity:0}}@keyframes pop{from{transform:scale(.92);opacity:0}}@keyframes sp{to{transform:rotate(360deg)}}@keyframes su{from{transform:translateY(36px);opacity:0}}
 
 /* latar cair: cahaya biru baja + sedikit amber, dengan kisi gambar teknik */
@@ -82,10 +82,10 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:0}
 .lc select:disabled{opacity:.7}
 .pw{position:relative}.pw input{padding-right:48px}.ey{position:absolute;right:4px;top:4px;width:40px;height:40px;border:0;background:none;font-size:19px;cursor:pointer;border-radius:10px;transition:.2s}
 @media(hover:hover){.lc select:hover,.lc input:hover{border-color:#93b4ea}.ey:hover{background:rgba(13,71,161,.08)}}
-.lb{height:50px;border:1px solid rgba(255,255,255,.35);border-radius:14px;color:#fff;font-weight:800;font-size:15px;background:linear-gradient(180deg,#3b7be0,#0d47a1);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 12px 24px -10px rgba(13,71,161,.7);transition:transform .2s,box-shadow .2s;display:flex;align-items:center;justify-content:center;gap:9px}
-@media(hover:hover){.lb:hover{transform:translateY(-1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 16px 28px -10px rgba(13,71,161,.8)}}
-.lb:active{transform:scale(.97)}
-.lb svg,.gb svg{width:20px;height:20px;transition:.3s;flex:none}
+.lgb{height:50px;border:1px solid rgba(255,255,255,.35);border-radius:14px;color:#fff;font-weight:800;font-size:15px;background:linear-gradient(180deg,#3b7be0,#0d47a1);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 12px 24px -10px rgba(13,71,161,.7);transition:transform .2s,box-shadow .2s;display:flex;align-items:center;justify-content:center;gap:9px}
+@media(hover:hover){.lgb:hover{transform:translateY(-1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 16px 28px -10px rgba(13,71,161,.8)}}
+.lgb:active{transform:scale(.97)}
+.lgb svg,.gb svg{width:20px;height:20px;transition:.3s;flex:none}
 .dv{display:flex;align-items:center;gap:10px;color:var(--mu);font-size:12px}.dv::before,.dv::after{content:'';flex:1;height:1px;background:var(--ln)}
 .gb{min-height:46px;padding:6px 12px;border-radius:14px;border:1px solid var(--gb);background:linear-gradient(180deg,rgba(255,255,255,.85),rgba(255,255,255,.5));box-shadow:var(--hi),0 4px 12px -6px rgba(10,37,64,.2);color:var(--bd);font-weight:700;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 9px;transition:transform .2s,box-shadow .2s}
 @media(hover:hover){.gb:hover{transform:translateY(-1px);box-shadow:var(--hi),0 12px 22px -10px rgba(13,71,161,.4)}}
@@ -326,7 +326,7 @@ body.kb #btm,body.kb .fab{display:none}
 .fab:active{transform:scale(.94)}
 #ts{top:calc(10px + env(safe-area-inset-top));bottom:auto;left:12px;right:12px;max-width:none}
 .to{animation:sd .3s}
-.lc select,.lc input{height:52px}.lb{height:54px}
+.lc select,.lc input{height:52px}.lgb{height:54px}
 /* toolbar data */
 .sr{flex:1 1 100%;min-width:0;min-height:48px;border-radius:16px;padding:0 8px 0 14px}
 .sr input{padding:13px 0}
@@ -402,7 +402,7 @@ body.kb #btm,body.kb .fab{display:none}
 <form class="lc" onsubmit="go();return false"><div class="lh"><div class="lw"><img class="lg" alt="Murinda"></div><h2>ERP Production</h2><span class="co">PT Murinda Sentra Baja</span></div><p>Masuk untuk mengelola produksi builtup dan komponen alat berat</p>
 <label>Pengguna<select id="us" disabled><option>Memuat pengguna…</option></select></label>
 <label>Password<div class="pw"><input id="pw" type="password" placeholder="Masukkan password" autocomplete="current-password"><button type="button" class="ey" onclick="ev()" aria-label="Tampilkan atau sembunyikan password">👁️</button></div></label>
-<button class="lb rp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><path d="M10 17l5-5-5-5"/><path d="M15 12H3"/></svg>Masuk</button><div class="dv">atau</div><button type="button" class="gb rp" onclick="gst()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Masuk sebagai Tamu <small>(hanya lihat)</small></button></form>
+<button type="submit" class="lgb rp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><path d="M10 17l5-5-5-5"/><path d="M15 12H3"/></svg>Masuk</button><div class="dv">atau</div><button type="button" class="gb rp" onclick="gst()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Masuk sebagai Tamu <small>(hanya lihat)</small></button></form>
 <button type="button" class="pic rp" onclick="pic()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 14h3v3M21 14v.01M14 21h.01M17 21h4v-4"/></svg><span>PIC Production</span></button>
 </div></div>
 <div id="app"><aside id="sb"><div class="brand"><div class="lw"><img class="lg" alt="Murinda"></div><div class="bn"><b>ERP Production</b><small>PT Murinda Sentra Baja</small></div></div><div class="msr"><span aria-hidden="true">🔎</span><input id="ms" type="search" placeholder="Cari menu…" autocomplete="off" oninput="msf()" aria-label="Cari menu"></div><nav id="nav"></nav>
